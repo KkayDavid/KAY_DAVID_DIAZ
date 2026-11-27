@@ -1,0 +1,12 @@
+LIST OF REFERENCES / CITATIONS
+GCI World 2026 Winter — Final Assignment
+Project: Data-Driven Churn Prediction & Proactive Retention for Telecom Company A
+
+1. Matsuo-Iwasawa Laboratory (2026). Final Assignment: Practical Guide & Examples — From Analysis to Business Proposal. GCI World, The University of Tokyo.
+2. Chen, T., & Guestrin, C. (2016). XGBoost: A Scalable Tree Boosting System. In Proceedings of the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining (KDD '16), pp. 785–794. https://doi.org/10.1145/2939672.2939785
+3. Ke, G., Meng, Q., Finley, T., Wang, T., Chen, W., Ma, W., Ye, Q., & Liu, T. Y. (2017). LightGBM: A Highly Efficient Gradient Boosting Decision Tree. Advances in Neural Information Processing Systems (NeurIPS 2017), 30, pp. 3146–3154. https://papers.nips.cc/paper/6907-lightgbm-a-highly-efficient-gradient-boosting-decision-tree
+4. GSMA Intelligence (2025). The Mobile Economy 2025: Subscriber Dynamics, ARPU Trends, and Churn Management in Global Telecoms. GSM Association, London, UK. https://www.gsmaintelligence.com
+5. Gartner Research (2024). Predictive Analytics in Communications Service Providers: Measuring ROI on Retention vs. Acquisition. Gartner IT Symposium/Xpo. https://www.gartner.com/en/telecommunications
+6. Fawcett, T. (2006). An Introduction to ROC Analysis. Pattern Recognition Letters, 27(8), pp. 861–874. https://doi.org/10.1016/j.patrec.2005.10.010
+7. Hastie, T., Tibshirani, R., & Friedman, J. (2009). The Elements of Statistical Learning: Data Mining, Inference, and Prediction. 2nd edition. Springer Series in Statistics. New York: Springer. https://link.springer.com/book/10.1007/978-0-387-84858-7
+8. Generative AI Disclosure: Gemini / Antigravity Agentic Assistant was utilized to assist in structuring consulting slide narratives, formatting visualization code, and conducting financial sensitivity modeling. All analytical results, model evaluations, and proposal formulations are original work. Session ID: ea9881bb-6a77-4d20-b8ac-18fd98417ae2.
